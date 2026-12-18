@@ -1,0 +1,51 @@
+// ============================================================
+//  Pwneglyph — Design tokens (DA reprise de pwne.fr / theme.css)
+//  Variables CSS dans :root => thémables à chaud, zéro magie.
+// ============================================================
+
+:root {
+  // ---- Couleurs DA ----
+  --gold:      #E8B64C;   // accent signature
+  --gold-dim:  #C8922E;   // accent survol / bordures actives
+  --gold-soft: #f1c45f;   // accent clair (hover bouton primaire)
+  --white:     #EAF0F6;   // texte principal
+  --night:     #0E141B;   // fond page
+  --card:      #161C25;   // surfaces
+  --card-2:    #1C242F;   // surface survolée
+  --border:    #2A3644;   // bordures
+  --muted:     #8A93A0;   // texte secondaire
+
+  // ---- Difficulté / sémantique ----
+  --easy:   #5BBF8A;
+  --medium: #E8B64C;
+  --hard:   #E0774A;
+  --insane: #D9484A;
+  --blood:  #D9484A;
+
+  // ---- Système ----
+  --radius:    12px;
+  --radius-sm: 8px;
+  --pill:      999px;
+  --gap:       16px;
+
+  --font-mono: "JetBrains Mono", ui-monospace, "DejaVu Sans Mono", monospace;
+
+  // ---- Layout ----
+  --container: 1080px;
+  --nav-h:     64px;
+
+  // ---- Focus (accessibilité clavier) ----
+  --focus: 0 0 0 3px rgba(232, 182, 76, .45);
+}
+
+// ---- Breakpoints (SCSS, build-time) ----
+$bp-sm: 560px;
+$bp-md: 820px;
+$bp-lg: 1024px;
+
+@mixin up($bp) {
+  @media (min-width: $bp) { @content; }
+}
+@mixin down($bp) {
+  @media (max-width: ($bp - 1px)) { @content; }
+}

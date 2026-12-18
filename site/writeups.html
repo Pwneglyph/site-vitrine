@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Writeups — Pwneglyph</title>
+  <meta name="description" content="Les writeups de la team Pwneglyph : nos résolutions de CTF commentées, catégorie par catégorie.">
+  <meta name="theme-color" content="#0E141B">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://pwneglyph.fr/writeups.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Writeups — Pwneglyph">
+  <meta property="og:description" content="Nos résolutions de CTF commentées, catégorie par catégorie.">
+  <meta property="og:url" content="https://pwneglyph.fr/writeups.html">
+  <meta property="og:image" content="/assets/logo/icon-512.png">
+
+  <link rel="icon" href="/assets/logo/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/logo/icon-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/logo/icon-512.png">
+
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Navigation principale">
+        <a class="nav__brand" href="/index.html" aria-label="Pwneglyph — accueil">
+          <img src="/assets/logo/logo-horizontal.svg" alt="Pwneglyph" width="150" height="42">
+        </a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu">☰</button>
+        <ul class="nav__links" id="nav-links">
+          <li><a class="nav__link" href="/index.html">Accueil</a></li>
+          <li><a class="nav__link" href="/writeups.html" aria-current="page">Writeups</a></li>
+          <li><a class="nav__link" href="/rejoindre.html">Rejoindre</a></li>
+          <li><a class="nav__link nav__link--ext" href="https://pwne.fr" rel="noopener">Plateforme</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Challenge library</p>
+          <h1>Writeups</h1>
+          <p class="muted">
+            Nos résolutions commentées. On explique le raisonnement — reconnaissance,
+            hypothèses, faille, exploitation, leçon — pas juste le payload final.
+          </p>
+        </div>
+
+        <!--
+          ========================================================
+          LISTE DES WRITEUPS — maintenue à la main pour l'instant.
+          Pour ajouter une entrée : dupliquer un <article class="card writeup"> …
+          Catégories dispo (badge) : badge--easy / --medium / --hard / --insane
+          Remplacer href="#" par le lien du writeup (repo, PDF, page…).
+          ========================================================
+        -->
+        <div class="grid">
+
+          <article class="card writeup card--link">
+            <div class="writeup__top">
+              <span class="writeup__cat">web</span>
+              <span class="badge badge--medium">MEDIUM</span>
+            </div>
+            <h2 class="writeup__title"><a href="#" data-todo="writeup">Exemple — Injection côté template</a></h2>
+            <p class="writeup__excerpt">Comment une SSTI mal filtrée mène à l'exécution de code. Du repérage au RCE, pas à pas.</p>
+            <div class="writeup__foot">
+              <span>par @pseudo</span>
+              <span class="todo-pill">exemple</span>
+            </div>
+          </article>
+
+          <article class="card writeup card--link">
+            <div class="writeup__top">
+              <span class="writeup__cat">crypto</span>
+              <span class="badge badge--easy">EASY</span>
+            </div>
+            <h2 class="writeup__title"><a href="#" data-todo="writeup">Exemple — RSA, petit exposant</a></h2>
+            <p class="writeup__excerpt">Quand e est trop petit et le message trop court : récupération du clair sans la clé privée.</p>
+            <div class="writeup__foot">
+              <span>par @pseudo</span>
+              <span class="todo-pill">exemple</span>
+            </div>
+          </article>
+
+          <article class="card writeup card--link">
+            <div class="writeup__top">
+              <span class="writeup__cat">forensics</span>
+              <span class="badge badge--hard">HARD</span>
+            </div>
+            <h2 class="writeup__title"><a href="#" data-todo="writeup">Exemple — Capture réseau piégée</a></h2>
+            <p class="writeup__excerpt">Reconstituer un transfert exfiltré dans un pcap, et remonter jusqu'au flag.</p>
+            <div class="writeup__foot">
+              <span>par @pseudo</span>
+              <span class="todo-pill">exemple</span>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="note mt-32">
+          <span>📝</span>
+          <span>
+            <strong>Ces entrées sont des exemples.</strong> La liste est pour l'instant
+            alimentée à la main dans <code>writeups.html</code>. Quand la team aura son repo
+            GitHub, on pourra brancher une génération auto — mais on reste statique pour la v1.
+          </span>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="/assets/logo/logo-horizontal.svg" alt="Pwneglyph" width="150" height="42">
+          <p class="muted">Team CTF française. On joue, on publie, on build.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="/index.html">Accueil</a></li>
+            <li><a href="/writeups.html">Writeups</a></li>
+            <li><a href="/rejoindre.html">Rejoindre</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Liens</h4>
+          <ul>
+            <li><a href="https://pwne.fr" rel="noopener">Plateforme pwne.fr ↗</a></li>
+            <li><a href="#" data-todo="discord-team">Discord team ↗</a></li>
+            <li><a href="#" data-todo="ctftime">CTFtime ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Pwneglyph</span>
+        <a href="/.well-known/security.txt">security.txt</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

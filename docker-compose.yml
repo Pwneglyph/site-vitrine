@@ -1,0 +1,43 @@
+# ============================================================
+#  Pwneglyph — vitrine. Déploiement durci.
+#  Local  : docker compose up --build  ->  http://localhost:8080
+#  VPS    : mettre un reverse proxy TLS (nginx/caddy/traefik)
+#           devant, qui forward vers ce conteneur (port 8080).
+# ============================================================
+
+services:
+  vitrine:
+    build: .
+    image: pwneglyph-vitrine:latest
+    container_name: pwneglyph-vitrine
+    restart: unless-stopped
+
+    # N'expose le port QUE sur la loopback de l'hôte.
+    # Le reverse proxy TLS tape sur 127.0.0.1:8080. Rien d'exposé publiquement.
+    ports:
+      - "127.0.0.1:8080:8080"
+
+    # ---- Durcissement conteneur ----
+    read_only: true                     # rootfs en lecture seule
+    volumes:                           # seul point inscriptible : /tmp, en RAM
+      - type: tmpfs
+        target: /tmp
+        tmpfs:
+          size: 16m
+          mode: 01777
+    security_opt:
+      - no-new-privileges:true          # pas d'escalade de privilèges
+    cap_drop:
+      - ALL                             # aucune capability Linux
+    user: "101:101"                     # non-root (utilisateur nginx de l'image)
+
+    # ---- Garde-fous ressources (anti-abus) ----
+    pids_limit: 128
+    mem_limit: 128m
+
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s

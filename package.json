@@ -1,0 +1,13 @@
+{
+  "name": "pwneglyph-vitrine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site vitrine de la team CTF Pwneglyph (statique, SASS, servi par nginx durci).",
+  "scripts": {
+    "build": "sass src/scss/main.scss:site/assets/css/main.css --style=compressed --no-source-map",
+    "watch": "sass --watch src/scss/main.scss:site/assets/css/main.css --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "1.83.4"
+  }
+}

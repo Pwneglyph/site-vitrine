@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.DS_Store
+*.zip
+
+# CSS compilé : régénéré par `npm run build` ou le build Docker.
+# Décommente si tu préfères ne jamais versionner le build :
+# site/assets/css/main.css
