@@ -1,0 +1,7 @@
+# HTTPS automatique (Let's Encrypt). Caddy gère le certif tout seul.
+# Prérequis : pwneglyph.fr doit pointer sur l'IP du VPS AVANT le 1er lancement.
+
+pwneglyph.fr, www.pwneglyph.fr {
+	encode gzip zstd
+	reverse_proxy vitrine:8080
+}
