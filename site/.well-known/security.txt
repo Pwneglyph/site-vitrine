@@ -1,8 +1,7 @@
 # security.txt — Pwneglyph (RFC 9116)
 # Pour signaler une faille sur ce site vitrine.
-# TODO: remplace le contact par ta vraie adresse / salon.
 
-Contact: mailto:security@pwneglyph.fr
+Contact: mailto:pwneglyph13@gmail.com
 Expires: 2027-12-18T00:00:00.000Z
 Preferred-Languages: fr, en
 Canonical: https://pwneglyph.fr/.well-known/security.txt
