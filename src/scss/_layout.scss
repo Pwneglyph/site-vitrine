@@ -35,17 +35,24 @@
   gap: 4px;
 
   @include down($bp-md) {
-    position: fixed;
-    inset: var(--nav-h) 0 auto 0;
+    // Ancré sous le header (sticky). Pas de position: fixed ici : le
+    // backdrop-filter du header en fait déjà le bloc conteneur.
+    position: absolute;
+    inset: 100% 0 auto 0;
+    max-height: calc(100vh - var(--nav-h));
+    overflow-y: auto;
     flex-direction: column;
     align-items: stretch;
     gap: 0;
     background: var(--card);
     border-bottom: 1px solid var(--border);
     padding: 8px;
-    transform: translateY(-120%);
-    transition: transform .18s ease;
-    &[data-open="true"] { transform: translateY(0); }
+    // visibility => menu fermé ni visible, ni cliquable, ni focusable
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: opacity .18s ease, transform .18s ease, visibility .18s;
+    &[data-open="true"] { visibility: visible; opacity: 1; transform: none; }
   }
 }
 .nav__link {
@@ -56,6 +63,7 @@
   transition: .15s ease;
   &:hover { color: var(--white); text-decoration: none; background: var(--card-2); }
   &[aria-current="page"] { color: var(--gold); }
+  @include down($bp-md) { display: block; padding: 12px; }
 }
 .nav__link--ext::after {
   content: " ↗";
