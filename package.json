@@ -4,6 +4,7 @@
   "private": true,
   "description": "Site vitrine de la team CTF Pwneglyph (statique, SASS, servi par nginx durci).",
   "scripts": {
+    "data": "node scripts/fetch-data.mjs",
     "build": "sass src/scss/main.scss:site/assets/css/main.css --style=compressed --no-source-map",
     "watch": "sass --watch src/scss/main.scss:site/assets/css/main.css --no-source-map"
   },

@@ -33,6 +33,8 @@ python3 -m http.server -d site 8080
 
 `npm run watch` recompile le CSS à chaque modif SCSS.
 
+`npm run data` régénère les stats CTFtime et la liste des writeups (voir [DEPLOY.md](DEPLOY.md)).
+
 ---
 ## Workflow de contribution
 

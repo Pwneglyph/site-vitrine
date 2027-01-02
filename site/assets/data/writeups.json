@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Nitecoin",
+    "category": "Web3",
+    "ctf": "niteCTF 2026",
+    "url": "https://github.com/Pwneglyph/writeups/blob/HEAD/niteCTF-2026/nitecoin/README.md"
+  },
+  {
+    "title": "Capture du lien (Opération AEGIS)",
+    "category": "Réseau",
+    "ctf": "Root-Me",
+    "url": "https://github.com/Pwneglyph/writeups/blob/HEAD/rootme-aegis/1-capture-du-lien/README.md"
+  },
+  {
+    "title": "Investigation / Journal de bord (Opération AEGIS)",
+    "category": "Forensics",
+    "ctf": "Root-Me",
+    "url": "https://github.com/Pwneglyph/writeups/blob/HEAD/rootme-aegis/2-investigation/README.md"
+  },
+  {
+    "title": "Localisation de la source (Opération AEGIS)",
+    "category": "RF",
+    "ctf": "Root-Me",
+    "url": "https://github.com/Pwneglyph/writeups/blob/HEAD/rootme-aegis/3-localisation-de-la-source/README.md"
+  },
+  {
+    "title": "Matériel abandonné (Opération AEGIS)",
+    "category": "Reverse",
+    "ctf": "Root-Me",
+    "url": "https://github.com/Pwneglyph/writeups/blob/HEAD/rootme-aegis/4-materiel-abandonne/README.md"
+  },
+  {
+    "title": "Attribution Forensic (Opération AEGIS)",
+    "category": "Forensics",
+    "ctf": "Root-Me",
+    "url": "https://github.com/Pwneglyph/writeups/blob/HEAD/rootme-aegis/5-attribution-forensic/README.md"
+  },
+  {
+    "title": "Rejeu de la vulnérabilité (Opération AEGIS)",
+    "category": "Pentest",
+    "ctf": "Root-Me",
+    "url": "https://github.com/Pwneglyph/writeups/blob/HEAD/rootme-aegis/6-rejeu-de-la-vulnerabilite/README.md"
+  },
+  {
+    "title": "NextPay (chaîne Enum → SSRF → XXE → RCE)",
+    "category": "Web",
+    "ctf": "ZeroDay Academy",
+    "url": "https://github.com/Pwneglyph/writeups/blob/HEAD/zerodayacademy/nextpay/README.md"
+  },
+  {
+    "title": "Travely (kill-chain complète)",
+    "category": "Web",
+    "ctf": "Zeroday Academy",
+    "url": "https://github.com/Pwneglyph/writeups/blob/HEAD/zerodayacademy/travely/README.md"
+  }
+]

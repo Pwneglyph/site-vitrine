@@ -18,6 +18,13 @@ COPY site ./site
 RUN npm run build \
  && test -s site/assets/css/main.css   # échoue si le CSS n'a pas été généré
 
+# données CTFtime / GitHub (en cas d'échec : JSON commités conservés).
+# DATA_REFRESH : changer sa valeur invalide le cache Docker de cette étape,
+# sinon un rebuild sans changement de code réutiliserait les anciennes données.
+COPY scripts ./scripts
+ARG DATA_REFRESH=0
+RUN echo "data refresh: ${DATA_REFRESH}" && npm run data
+
 # ---- Stage 2 : runtime nginx non-root ----
 FROM nginxinc/nginx-unprivileged:1.27-alpine
 

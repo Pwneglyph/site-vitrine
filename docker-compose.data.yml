@@ -1,0 +1,10 @@
+# ============================================================
+#  Surcouche OPTIONNELLE : rafraîchir les données sans rebuild.
+#  Monte un dossier de l'hôte (rempli par cron) en lecture seule.
+#  Mise en place : voir DEPLOY.md
+# ============================================================
+
+services:
+  vitrine:
+    volumes:
+      - ${DATA_HOST_DIR:-/srv/pwneglyph-data}:/usr/share/nginx/html/assets/data:ro

@@ -27,6 +27,9 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
+// Un display: grid/flex ne doit pas annuler l'attribut hidden
+[hidden] { display: none !important; }
+
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
