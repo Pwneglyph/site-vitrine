@@ -19,8 +19,9 @@
   <link rel="icon" href="/assets/logo/icon-512.png" sizes="512x512" type="image/png">
   <link rel="apple-touch-icon" href="/assets/logo/icon-512.png">
 
-  <link rel="stylesheet" href="/assets/css/main.css?v=2">
+  <link rel="stylesheet" href="/assets/css/main.css?v=3">
   <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/data.js?v=1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
@@ -54,14 +55,7 @@
           </p>
         </div>
 
-        <!--
-          ========================================================
-          LISTE DES WRITEUPS — maintenue à la main pour l'instant.
-          Pour ajouter une entrée : dupliquer un <article class="card writeup"> …
-          Catégories dispo (badge) : badge--easy / --medium / --hard / --insane
-          Remplacer href="#" par le lien du writeup (repo, PDF, page…).
-          ========================================================
-        -->
+        <!-- Message affiché en permanence : il sert aussi de repli si writeups.json est vide -->
         <div class="note">
           <span>🏴</span>
           <span>
@@ -74,22 +68,8 @@
         <div class="btn-row mt-32">
           <a class="btn btn--primary" href="https://github.com/Pwneglyph/writeups" rel="noopener" target="_blank">Lire les writeups sur GitHub ↗</a>
         </div>
-        <div class="grid">
-
-          <!-- <article class="card writeup card--link">
-            <div class="writeup__top">
-              <span class="writeup__cat">web</span>
-              <span class="badge badge--medium">MEDIUM</span>
-            </div>
-            <h2 class="writeup__title"><a href="#" data-todo="writeup">Exemple — Injection côté template</a></h2>
-            <p class="writeup__excerpt">Comment une SSTI mal filtrée mène à l'exécution de code. Du repérage au RCE, pas à pas.</p>
-            <div class="writeup__foot">
-              <span>par @pseudo</span>
-              <span class="todo-pill">exemple</span>
-            </div>
-          </article> -->
-
-        </div>
+        <!-- Cartes générées par data.js depuis /assets/data/writeups.json -->
+        <div class="grid mt-32" id="writeups-list"></div>
       </div>
     </section>
   </main>

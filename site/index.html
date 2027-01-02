@@ -20,8 +20,9 @@
   <link rel="icon" href="/assets/logo/icon-512.png" sizes="512x512" type="image/png">
   <link rel="apple-touch-icon" href="/assets/logo/icon-512.png">
 
-  <link rel="stylesheet" href="/assets/css/main.css?v=2">
+  <link rel="stylesheet" href="/assets/css/main.css?v=3">
   <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/data.js?v=1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Aller au contenu</a>
@@ -127,16 +128,36 @@
         </div>
         <div class="grid grid--3">
           <div class="card stat">
+            <!-- Manuel : pas un champ direct de l'API CTFtime -->
             <div class="stat__num">2</div>
             <div class="stat__label">CTF joués</div>
           </div>
           <div class="card stat">
-            <div class="stat__num">9</div>
+            <div class="stat__num" id="writeups-count">9</div>
             <div class="stat__label">writeups publiés</div>
           </div>
           <div class="card stat">
             <div class="stat__num">2026</div>
             <div class="stat__label">première saison</div>
+          </div>
+        </div>
+        <!-- Classement CTFtime : rempli par data.js quand la team est classée -->
+        <p class="note mt-20" id="ctftime-unranked">
+          <span>📈</span>
+          <span><strong>CTFtime :</strong> pas encore de classement à afficher, on débute. On joue d'abord, le rang suivra.</span>
+        </p>
+        <div class="grid grid--3 mt-20" id="ctftime-ranking" hidden>
+          <div class="card stat">
+            <div class="stat__num" data-stat="rating_place"></div>
+            <div class="stat__label">rang mondial CTFtime <span data-stat-year></span></div>
+          </div>
+          <div class="card stat">
+            <div class="stat__num" data-stat="country_place"></div>
+            <div class="stat__label">rang FR CTFtime <span data-stat-year></span></div>
+          </div>
+          <div class="card stat">
+            <div class="stat__num" data-stat="rating_points"></div>
+            <div class="stat__label">points CTFtime <span data-stat-year></span></div>
           </div>
         </div>
         <p class="note mt-20">
